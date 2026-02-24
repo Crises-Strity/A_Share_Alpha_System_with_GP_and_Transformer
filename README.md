@@ -24,7 +24,6 @@ An industrial-grade quantitative research pipeline for the Chinese A-Share marke
 
 ## 📈 Performance Visualization
 
-*(Insert your backtest_diag.png here)*
 ![Diagnostic Backtest](results/backtest_diag.png)
 
 *The chart demonstrates the strategy's robust monotonic sorting capability. The Top-decile (Red) significantly outperforms the Market Benchmark (Grey), while the Bottom-decile (Green) acts as a highly effective short-leg indicator.*
@@ -37,17 +36,25 @@ An industrial-grade quantitative research pipeline for the Chinese A-Share marke
 
 2. **Execute Pipeline**:
 
-   # Step 1: Download and clean data (Takes ~1 hour)
+   * Step 1: Download and clean data (Takes ~1 hour)
+   ```bash
    python src/data_loader.py
+   ```
 
-   # Step 2: Mine genetic factors (Outputs Top 10 formulas)
+   * Step 2: Mine genetic factors (Outputs Top 10 formulas)
+   ```bash
    python src/factor_mining.py
+   ```
 
-   # Step 3: Train Transformer model
+   * Step 3: Train Transformer model
+   ```bash
    python src/model_run.py
+   ```
 
-   # Step 4: Run backtest and generate plots
+   * Step 4: Run backtest and generate plots
+   ```bash
    python src/backtest.py
+   ```
 
 ## 🛠️ Future Work
    Introduce covariance matrix estimation and turnover constraints to optimize the portfolio under realistic transaction costs (e.g., 0.15% bi-lateral).
