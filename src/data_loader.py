@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 # ==========================================
 # 配置区域
 # ==========================================
-TUSHARE_TOKEN = '6e8c44bf9a9abe4be45c37a5a11f73b6ba6dc1db80778ff165d82c6c'  # 替换为你的 Token
+TUSHARE_TOKEN = 'Your_Token'  # 替换为你的 Token
 START_DATE = '20180101'
 END_DATE = '20251231'  # 或者 '20250101'
 DATA_PATH = '../data'  # 本地数据存储路径
