@@ -1,18 +1,13 @@
-# 数据和模型文件 (严禁上传)
-data/*.parquet
-data/*.csv
-models/*.pkl
-models/*.pth
-
-# Python 缓存
+.DS_Store
+.pytest_cache/
+.venv/
 __pycache__/
 *.py[cod]
-*$py.class
+*.db
+*.parquet
+*.pkl
+*.pth
 
-# Mac 系统文件
-.DS_Store
-
-# 虚拟环境
-venv/
-env/
-.env
+data/
+models/
+artifacts/
