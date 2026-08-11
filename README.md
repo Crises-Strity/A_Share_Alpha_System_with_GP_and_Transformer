@@ -147,7 +147,7 @@ Source: [bootstrap_uncertainty.csv](reports/tables/bootstrap_uncertainty.csv).
 ## Project structure
 
 ```text
-A_Share_Alpha_System（改）/
+A_Share_Alpha_System/
 ├── data/raw/                  # Local A-share daily Parquet panel
 ├── models/                    # Factor configuration and Transformer checkpoint
 ├── artifacts/cache/           # Validated prediction ledger and metadata
