@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.3.3
+torch==2.2.2
+scipy==1.15.3
+scikit-learn==1.7.1
+joblib==1.5.1
+pyarrow==23.0.0
+matplotlib==3.10.7
+pytest==9.0.2
